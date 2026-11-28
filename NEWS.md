@@ -48,6 +48,8 @@ paths with arrows at both ends keep their attributes on the right
 elements.
 - `geom_sf_interactive()` no longer draws arrows on a layer mixing lines
 with other geometries, as 'ggplot2' does.
+- Lines react to the mouse on their stroke only: the area they enclose
+caught the hover, and hid the elements drawn inside it.
 
 Legends and themes:
 
