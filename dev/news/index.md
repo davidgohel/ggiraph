@@ -64,6 +64,8 @@ Interactive geoms now draw like their ‘ggplot2’ 4.0 counterparts:
 - [`geom_sf_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_sf_interactive.md)
   no longer draws arrows on a layer mixing lines with other geometries,
   as ‘ggplot2’ does.
+- Lines react to the mouse on their stroke only: the area they enclose
+  caught the hover, and hid the elements drawn inside it.
 
 Legends and themes:
 
