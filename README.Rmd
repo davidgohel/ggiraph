@@ -46,7 +46,9 @@ reactive value from the server part of your application. With Shiny, `{ggiraph}`
 interaction with graph elements, legends elements, titles and ggplot theme elements 
 from the server part; each selection is available as a reactive value.
 
-![](man/figures/image_girafe.png)
+![A scatter plot and a bar chart of penguins made interactive with ggiraph: the mouse is over a Gentoo penguin, the Gentoo points and bars of both plots are highlighted and a tooltip summarises the species](man/figures/image_girafe.svg)
+
+Try the interactive graphics in the [ggiraph book](https://www.ardata.fr/ggiraph-book/).
 
 
 > Under the hood, `{ggiraph}` is an htmlwidget and a ggplot2 extension. It allows graphics 
