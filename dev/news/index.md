@@ -72,6 +72,8 @@ Interactive geoms now draw like their ‘ggplot2’ 4.0 counterparts:
   page.
 - `hover_nearest = TRUE` works without a `tooltip`: the nearest element
   was only searched when a tooltip listened to the mouse moves.
+- A graphic is drawn in a Shiny output whose id contains a dot
+  (`girafeOutput("my.plot")`): the output stayed empty.
 
 Legends and themes:
 

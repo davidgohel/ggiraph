@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">ggiraph package</a>
 
-    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">0.9.8.046</small>
+    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">0.9.8.047</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -73,6 +73,7 @@
 <li>The zoom button of the toolbar shows its state again (active colour, “deactivate” title) when clicked, and <code>opts_zoom(default_on = TRUE)</code> activates the button of its own graphic, not the first one of the page.</li>
 <li>
 <code>hover_nearest = TRUE</code> works without a <code>tooltip</code>: the nearest element was only searched when a tooltip listened to the mouse moves.</li>
+<li>A graphic is drawn in a Shiny output whose id contains a dot (<code>girafeOutput("my.plot")</code>): the output stayed empty.</li>
 </ul><p>Legends and themes:</p>
 <ul><li>
 <code><a href="../reference/guide_coloursteps_interactive.html">guide_coloursteps_interactive()</a></code> draws one rectangle per class, like ‘ggplot2’.</li>
