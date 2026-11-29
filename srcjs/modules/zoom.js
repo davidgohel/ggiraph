@@ -62,7 +62,8 @@ export default class ZoomHandler {
             icon: "<svg xmlns='http://www.w3.org/2000/svg' role='img' viewBox='0 0 512 512'><g><ellipse ry='150' rx='150' cy='213' cx='203.5' stroke-width='50' fill='transparent'/><line y2='455.5' x2='416' y1='331.5' x1='301' stroke-width='50'/><line y2='455' x2='0' y1='0' x1='416' stroke-width='30'/></g></svg>"
           }
         },
-        onclick: function (dat) {
+        // d3 (>= 6) calls the listeners with the event, then the datum
+        onclick: function (event, dat) {
           const el = d3.select(this);
           let state;
           let stateKey;
@@ -152,8 +153,11 @@ export default class ZoomHandler {
   }
 
   updateButtonState() {
-    // Update the toolbar button state to reflect current zoom state
-    const button = d3.select('.ggiraph-toolbar-icon-zoom_onoff');
+    // Update the toolbar button state to reflect current zoom state;
+    // the button of this graphic, not the first one of the page
+    const button = d3.select(
+      '#' + this.svgid + '_toolbar .ggiraph-toolbar-icon-zoom_onoff'
+    );
     if (!button.empty()) {
       const data = button.datum();
       if (data) {
