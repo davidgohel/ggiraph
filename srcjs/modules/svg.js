@@ -1,5 +1,5 @@
 import * as d3 from 'd3';
-import { isIE, parseFunction } from './utils';
+import { isIE, parseFunction, idSelector } from './utils';
 import ToolbarHandler from './toolbar.js';
 import ZoomHandler from './zoom.js';
 import TooltipHandler from './tooltip.js';
@@ -13,6 +13,7 @@ import FullscreenHandler from './fullscreen.js';
 export default class SVGObject {
   constructor(containerid, shinyMode) {
     this.containerid = containerid;
+    this.containerSelector = idSelector(containerid);
     this.svgid = null;
     this.handlers = new Map();
     this.shinyMode = shinyMode;
@@ -34,10 +35,10 @@ export default class SVGObject {
     }
 
     // remove any old style element
-    d3.select('#' + this.containerid + ' style').remove();
+    d3.select(this.containerSelector + ' style').remove();
 
     // remove any old container element
-    d3.select('#' + this.containerid + ' div.girafe_container_std').remove();
+    d3.select(this.containerSelector + ' div.girafe_container_std').remove();
   }
 
   setSvgId(id) {
@@ -47,14 +48,14 @@ export default class SVGObject {
   addStyle(styleArray) {
     const css = styleArray.join('\n').replace(/SVGID_/g, this.svgid);
 
-    d3.select('#' + this.containerid)
+    d3.select(this.containerSelector)
       .append('style')
       .attr('type', 'text/css')
       .text(css);
   }
 
   addSvg(svg, jsstr) {
-    d3.select('#' + this.containerid)
+    d3.select(this.containerSelector)
       .append('div')
       .attr('class', 'girafe_container_std')
       .html(svg);
@@ -68,7 +69,7 @@ export default class SVGObject {
   IEFixResize(width, ratio) {
     if (isIE()) {
       d3.select('#' + this.svgid).classed('girafe_svg_ie', true);
-      d3.select('#' + this.containerid + ' div')
+      d3.select(this.containerSelector + ' div')
         .classed('girafe_container_ie', true)
         .style('width', Math.round(width * 100) + '%')
         .style('padding-bottom', Math.round(width * ratio * 100) + '%');
@@ -85,7 +86,7 @@ export default class SVGObject {
 
   fixSize(width, height) {
     d3.select('#' + this.svgid).attr('preserveAspectRatio', 'xMidYMin meet');
-    d3.select('#' + this.containerid + ' .girafe_container_std').style(
+    d3.select(this.containerSelector + ' .girafe_container_std').style(
       'width',
       '100%'
     );
@@ -97,7 +98,7 @@ export default class SVGObject {
   // fill mode: the svg takes the size of its container, the toolbar
   // excepted, and follows it when it is resized
   fillContainer() {
-    d3.select('#' + this.containerid + ' .girafe_container_std').classed(
+    d3.select(this.containerSelector + ' .girafe_container_std').classed(
       'girafe_container_fill',
       true
     );
@@ -115,7 +116,7 @@ export default class SVGObject {
 
   removeContainerLimits() {
     if (!isIE()) {
-      d3.select('#' + this.containerid)
+      d3.select(this.containerSelector)
         .style('width', null)
         .style('height', null);
     }

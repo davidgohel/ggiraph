@@ -55,6 +55,8 @@ caught the hover, and hid the elements drawn inside it.
 activates the button of its own graphic, not the first one of the page.
 - `hover_nearest = TRUE` works without a `tooltip`: the nearest element
 was only searched when a tooltip listened to the mouse moves.
+- A graphic is drawn in a Shiny output whose id contains a dot
+(`girafeOutput("my.plot")`): the output stayed empty.
 
 Legends and themes:
 

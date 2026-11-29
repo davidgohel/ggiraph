@@ -47,3 +47,11 @@ export function isIE() {
 export function isMacLike() {
   return /(Mac|iPhone|iPod|iPad)/i.test(navigator.platform);
 }
+
+// css selector of an element id: the output id of a Shiny application can
+// contain characters with a meaning in css (a dot: "my.plot")
+export function idSelector(id) {
+  const escaped =
+    typeof CSS !== 'undefined' && CSS.escape ? CSS.escape(id) : id;
+  return '#' + escaped;
+}

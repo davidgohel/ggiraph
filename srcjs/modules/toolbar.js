@@ -1,8 +1,10 @@
 import * as d3 from 'd3';
+import { idSelector } from './utils';
 
 export default class ToolbarHandler {
   constructor(containerid, svgid, options) {
     this.containerid = containerid;
+    this.containerSelector = idSelector(containerid);
     this.svgid = svgid;
     this.clsName = options.clsName;
     this.position = options.position;
@@ -34,7 +36,7 @@ export default class ToolbarHandler {
 
     if (!this.fixed) {
       toolbarEl = d3
-        .select('#' + this.containerid + ' .girafe_container_std')
+        .select(this.containerSelector + ' .girafe_container_std')
         .append('div')
         .attr('id', this.svgid + '_toolbar')
         .classed(this.clsName, true)
@@ -43,14 +45,14 @@ export default class ToolbarHandler {
         .attr('data-forsvg', this.svgid);
     } else if (this.fixed && this.position.includes('bottom')) {
       toolbarEl = d3
-        .select('#' + this.containerid + ' .girafe_container_std')
+        .select(this.containerSelector + ' .girafe_container_std')
         .append('div')
         .attr('id', this.svgid + '_toolbar')
         .classed(this.clsName, true)
         .attr('data-forsvg', this.svgid);
     } else {
       toolbarEl = d3
-        .select('#' + this.containerid + ' .girafe_container_std')
+        .select(this.containerSelector + ' .girafe_container_std')
         .insert('div', ':first-child')
         .attr('id', this.svgid + '_toolbar')
         .classed(this.clsName, true)
@@ -151,7 +153,7 @@ export default class ToolbarHandler {
   clear(event) {
     if (!this.fixed && this.on && !this.isValidTarget(event.relatedTarget)) {
       this.on = false;
-      d3.select('#' + this.containerid)
+      d3.select(this.containerSelector)
         .select('.' + this.clsName)
         .transition()
         .duration(this.delay_out)
