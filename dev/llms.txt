@@ -76,10 +76,16 @@ girafe(ggobj = gg_point)
 
 - If used within a shiny application, elements associated with an id
   (`data_id`) can be selected and manipulated on client and server
-  sides. The list of selected values will be stored in in a reactive
-  value named `[shiny_id]_selected`.
+  sides. The list of selected values will be stored in a reactive value
+  named `[shiny_id]_selected`.
 
-![](reference/figures/shiny_girafe.png)
+![Diagram: points selected with the lasso in the browser are sent to the
+server as input\$plot_selected; the server uses them and can set the
+selection back](reference/figures/shiny_selection.svg)
+
+Diagram: points selected with the lasso in the browser are sent to the
+server as `input$plot_selected`; the server uses them and can set the
+selection back
 
 ### Available interactive layers
 

@@ -105,9 +105,11 @@
 <h3 id="with-shiny">With Shiny<a class="anchor" aria-label="anchor" href="#with-shiny"></a>
 </h3>
 <ul>
-<li>If used within a shiny application, elements associated with an id (<code>data_id</code>) can be selected and manipulated on client and server sides. The list of selected values will be stored in in a reactive value named <code>[shiny_id]_selected</code>.</li>
+<li>If used within a shiny application, elements associated with an id (<code>data_id</code>) can be selected and manipulated on client and server sides. The list of selected values will be stored in a reactive value named <code>[shiny_id]_selected</code>.</li>
 </ul>
-<p><img src="reference/figures/shiny_girafe.png"></p>
+<div class="float">
+<img src="reference/figures/shiny_selection.svg" alt="Diagram: points selected with the lasso in the browser are sent to the server as input$plot_selected; the server uses them and can set the selection back"><div class="figcaption">Diagram: points selected with the lasso in the browser are sent to the server as <code>input$plot_selected</code>; the server uses them and can set the selection back</div>
+</div>
 </div>
 <div class="section level3">
 <h3 id="available-interactive-layers">Available interactive layers<a class="anchor" aria-label="anchor" href="#available-interactive-layers"></a>
