@@ -188,6 +188,11 @@ test_that("opts_toolbar", {
   opts <- settings_with(opts_toolbar(pngname = "foo"))$toolbar
   expect_equal(opts$pngname, "foo", info = "check pngname argument")
 
+  expect_equal(settings_with(opts_toolbar())$toolbar$pngscale, 2)
+  expect_equal(settings_with(opts_toolbar(pngscale = 3))$toolbar$pngscale, 3)
+  expect_error(opts_toolbar(pngscale = 0), info = "check pngscale argument")
+  expect_error(opts_toolbar(pngscale = "2"), info = "check pngscale argument")
+
   expect_error(opts_toolbar(tooltips = "b"), info = "check tooltips argument")
   expect_error(opts_toolbar(tooltips = list("b")), info = "check tooltips argument")
   opts <- settings_with(opts_toolbar(tooltips = list("a"="b")))$toolbar

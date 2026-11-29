@@ -16,7 +16,8 @@ opts_toolbar(
   bg_color = NULL,
   icon_color = NULL,
   icon_active_color = NULL,
-  icon_hover_color = NULL
+  icon_hover_color = NULL,
+  pngscale = 2
 )
 }
 \arguments{
@@ -63,6 +64,10 @@ of the toolbar, as CSS color values (e.g. \code{"#333333"}, \code{"white"} or
 icons, the color of the icons of active buttons (zoom activated, lasso
 deselection) and the color of the hovered icon. If \code{NULL} (default),
 the default colors are used.}
+
+\item{pngscale}{The size of the png file, relative to the size of the
+svg: with the default \code{2}, a graphic of 6 x 4 inches (432 x 288 pixels)
+gives a png of 864 x 576 pixels.}
 }
 \description{
 Allows customization of the toolbar

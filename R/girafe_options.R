@@ -313,6 +313,9 @@ check_zoom_range <- function(min, max, call = caller_env()) {
 #' One of 'top', 'bottom', 'topleft', 'topright', 'bottomleft', 'bottomright'
 #' @param saveaspng Show (TRUE) or hide (FALSE) the 'download png' button.
 #' @param pngname The default basename (without .png extension) to use for the png file.
+#' @param pngscale The size of the png file, relative to the size of the
+#' svg: with the default `2`, a graphic of 6 x 4 inches (432 x 288 pixels)
+#' gives a png of 864 x 576 pixels.
 #' @param delay_mouseover The duration in milliseconds of the
 #' transition associated with toolbar display.
 #' @param delay_mouseout The duration in milliseconds of the
@@ -461,12 +464,14 @@ opts_toolbar <- function(
   bg_color = NULL,
   icon_color = NULL,
   icon_active_color = NULL,
-  icon_hover_color = NULL
+  icon_hover_color = NULL,
+  pngscale = 2
 ) {
   position <- arg_match(position)
   check_bool(saveaspng)
   check_string(pngname, allow_empty = FALSE)
   check_not_blank(pngname)
+  check_number_positive(pngscale)
   if (!is.null(tooltips) && !(is.list(tooltips) && is_named(tooltips))) {
     cli::cli_abort("{.arg tooltips} must be a named list or {.code NULL}.")
   }
@@ -731,6 +736,7 @@ opts_setting <- function(x, call = caller_env()) {
       list(
         position = x$position,
         pngname = x$pngname,
+        pngscale = x$pngscale,
         tooltips = x$tooltips,
         fixed = x$fixed,
         hidden = hidden,

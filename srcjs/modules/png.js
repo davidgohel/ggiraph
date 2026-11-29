@@ -4,6 +4,7 @@ export default class PngHandler {
   constructor(svgid, options) {
     this.svgid = svgid;
     this.pngname = options.pngname + '.png';
+    this.pngscale = options.pngscale || 1;
   }
 
   init() {
@@ -40,6 +41,7 @@ export default class PngHandler {
     }
     saveSvgAsPng(document.getElementById(this.svgid), this.pngname, {
       encoderOptions: 1,
+      scale: this.pngscale,
       fonts: this.fonts
     });
   }

@@ -3,6 +3,8 @@
 ## Features
 
 - New `scale_linewidth_*_interactive()` scales.
+- The png downloaded from the toolbar is twice the size of the svg, for a
+sharper image: `opts_toolbar(pngscale = )` changes this factor.
 - Options now combine argument by argument, whether they come from
 `set_girafe_defaults()`, `girafe(options = )` or `girafe_options()`:
 `opts_tooltip(offx = 0)` keeps the css of your defaults (#328). An

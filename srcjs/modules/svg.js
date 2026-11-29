@@ -324,7 +324,10 @@ export default class SVGObject {
 
     try {
       if (!options.hidden.includes('saveaspng')) {
-        handler = new PngHandler(this.svgid, { pngname: options.pngname });
+        handler = new PngHandler(this.svgid, {
+          pngname: options.pngname,
+          pngscale: options.pngscale
+        });
         if (handler.init()) this.handlers.set('png', handler);
       }
     } catch (e) {
