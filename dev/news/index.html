@@ -7,7 +7,7 @@
 
     <a class="navbar-brand me-2" href="../index.html">ggiraph package</a>
 
-    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">0.9.8.047</small>
+    <small class="nav-text text-danger me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="In-development version">0.9.8.048</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -35,6 +35,7 @@
 <div class="section level3">
 <h3 id="features-0-9-8">Features<a class="anchor" aria-label="anchor" href="#features-0-9-8"></a></h3>
 <ul><li>New <code>scale_linewidth_*_interactive()</code> scales.</li>
+<li>The png downloaded from the toolbar is twice the size of the svg, for a sharper image: <code>opts_toolbar(pngscale = )</code> changes this factor.</li>
 <li>Options now combine argument by argument, whether they come from <code><a href="../reference/set_girafe_defaults.html">set_girafe_defaults()</a></code>, <code>girafe(options = )</code> or <code><a href="../reference/girafe_options.html">girafe_options()</a></code>: <code>opts_tooltip(offx = 0)</code> keeps the css of your defaults (<a href="https://github.com/davidgohel/ggiraph/issues/328" class="external-link">#328</a>). An <code>opts_*()</code> object only keeps the arguments you give it, and prints nicely.</li>
 </ul></div>
 <div class="section level3">

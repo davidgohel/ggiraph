@@ -17,7 +17,8 @@ opts_toolbar(
   bg_color = NULL,
   icon_color = NULL,
   icon_active_color = NULL,
-  icon_hover_color = NULL
+  icon_hover_color = NULL,
+  pngscale = 2
 )
 ```
 
@@ -79,6 +80,12 @@ opts_toolbar(
   the color of the icons, the color of the icons of active buttons (zoom
   activated, lasso deselection) and the color of the hovered icon. If
   `NULL` (default), the default colors are used.
+
+- pngscale:
+
+  The size of the png file, relative to the size of the svg: with the
+  default `2`, a graphic of 6 x 4 inches (432 x 288 pixels) gives a png
+  of 864 x 576 pixels.
 
 ## Note
 

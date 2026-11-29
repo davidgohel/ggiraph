@@ -128,5 +128,6 @@ girafe_defaults()
 #>  $ icon_color       : NULL
 #>  $ icon_active_color: NULL
 #>  $ icon_hover_color : NULL
+#>  $ pngscale         : num 2
 #> 
 ```

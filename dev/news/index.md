@@ -5,6 +5,8 @@
 ### Features
 
 - New `scale_linewidth_*_interactive()` scales.
+- The png downloaded from the toolbar is twice the size of the svg, for
+  a sharper image: `opts_toolbar(pngscale = )` changes this factor.
 - Options now combine argument by argument, whether they come from
   [`set_girafe_defaults()`](https://davidgohel.github.io/ggiraph/dev/reference/set_girafe_defaults.md),
   `girafe(options = )` or
