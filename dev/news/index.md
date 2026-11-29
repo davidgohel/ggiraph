@@ -70,6 +70,8 @@ Interactive geoms now draw like their ‘ggplot2’ 4.0 counterparts:
   “deactivate” title) when clicked, and `opts_zoom(default_on = TRUE)`
   activates the button of its own graphic, not the first one of the
   page.
+- `hover_nearest = TRUE` works without a `tooltip`: the nearest element
+  was only searched when a tooltip listened to the mouse moves.
 
 Legends and themes:
 
