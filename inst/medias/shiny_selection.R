@@ -218,7 +218,8 @@ arrow_defs <- paste0(
 top_y <- 170
 bottom_y <- 410
 svg <- paste(
-  sprintf("<svg xmlns='http://www.w3.org/2000/svg' width='%d' height='%d' viewBox='0 0 %d %d'>", width, height, width, height),
+  # displayed at 80%: close to the width of the first image of the README
+  sprintf("<svg xmlns='http://www.w3.org/2000/svg' width='%d' height='%d' viewBox='0 0 %d %d'>", round(width * 0.8), round(height * 0.8), width, height),
   "<title>Selection with Shiny: the ids of the elements selected in the browser are sent to the server as input$plot_selected; the server can also set the selection.</title>",
   arrow_defs,
   sprintf("<rect width='%d' height='%d' rx='16' fill='#F6F7F9'/>", width, height),
