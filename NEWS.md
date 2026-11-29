@@ -53,6 +53,8 @@ caught the hover, and hid the elements drawn inside it.
 - The zoom button of the toolbar shows its state again (active colour,
 "deactivate" title) when clicked, and `opts_zoom(default_on = TRUE)`
 activates the button of its own graphic, not the first one of the page.
+- `hover_nearest = TRUE` works without a `tooltip`: the nearest element
+was only searched when a tooltip listened to the mouse moves.
 
 Legends and themes:
 

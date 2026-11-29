@@ -34,6 +34,12 @@ export class MouseHandler {
       this.nearestHandler = null;
     }
 
+    // the nearest element is searched on mouse move: listen to it even
+    // when no other handler does (no tooltip)
+    if (this.nearestHandler && !this.event_types.includes('pointermove')) {
+      this.event_types.push('pointermove');
+    }
+
     // add listeners
     const svgNode = document.getElementById(this.svgid);
     let use_capture;
