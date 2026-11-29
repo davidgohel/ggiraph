@@ -66,6 +66,10 @@ Interactive geoms now draw like their ‘ggplot2’ 4.0 counterparts:
   as ‘ggplot2’ does.
 - Lines react to the mouse on their stroke only: the area they enclose
   caught the hover, and hid the elements drawn inside it.
+- The zoom button of the toolbar shows its state again (active colour,
+  “deactivate” title) when clicked, and `opts_zoom(default_on = TRUE)`
+  activates the button of its own graphic, not the first one of the
+  page.
 
 Legends and themes:
 
