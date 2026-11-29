@@ -41,11 +41,17 @@ elements**, via the following aesthetics:
 
 ![A scatter plot and a bar chart of penguins made interactive with ggiraph: the mouse is over a Gentoo penguin, the Gentoo points and bars of both plots are highlighted and a tooltip summarises the species](man/figures/image_girafe.svg)
 
-Try the interactive graphics in the [ggiraph book](https://www.ardata.fr/ggiraph-book/).
-
 > Under the hood, `{ggiraph}` is an htmlwidget and a ggplot2 extension.
 > It allows graphics to be interactive, by exporting them as SVG
 > documents and using special attributes on the various elements.
+
+### Documentation
+
+- The [ggiraph book](https://www.ardata.fr/ggiraph-book/) is the guide:
+  how to make graphics interactive, customize them and use them with
+  Shiny, with interactive examples to try.
+- The [function reference](https://davidgohel.github.io/ggiraph/reference/)
+  documents every function and argument.
 
 ## Usage
 
@@ -112,10 +118,6 @@ install.packages("ggiraph")
 
 ## Resources
 
-### Online documentation
-
-The help pages are located at <https://davidgohel.github.io/ggiraph/>.
-
 ### Getting help
 
 If you have questions about how to use the package, visit Stackoverflow
@@ -128,7 +130,7 @@ read them and answer when possible.
 ### Bug reports
 
 Bugs are reported through [GitHub
-issues](https://github.com/davidgohel/rvg/issues/new/choose). The issue
+issues](https://github.com/davidgohel/ggiraph/issues/new/choose). The issue
 form requires a reproducible example (a
 [reprex](https://reprex.tidyverse.org/)) and the output of
 `sessionInfo()`; reports missing these elements are closed without
@@ -136,7 +138,7 @@ further response. The more reproducible your report, the more time can
 go into investigating the bug rather than reconstructing it.
 
 For usage questions (“how do I do X with ggiraph”), please read
-<https://ardata.fr/ggiraph-book/> or ask on [Stack
+<https://www.ardata.fr/ggiraph-book/> or ask on [Stack
 Overflow](https://stackoverflow.com/questions/tagged/r) with the `[r]`
 tag instead.
 

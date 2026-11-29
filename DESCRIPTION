@@ -1,7 +1,7 @@
 Type: Package
 Package: ggiraph
 Title: Make 'ggplot2' Graphics Interactive
-Version: 0.9.8.048
+Version: 0.9.8.049
 Authors@R: c(
     person("David", "Gohel", , "david.gohel@ardata.fr", role = c("aut", "cre")),
     person("Panagiotis", "Skintzos", , "sigmapi@posteo.net", role = "aut"),
@@ -22,7 +22,9 @@ Authors@R: c(
   )
 Description: Create interactive 'ggplot2' graphics using 'htmlwidgets'.
 License: GPL-3
-URL: https://davidgohel.github.io/ggiraph/
+URL: https://davidgohel.github.io/ggiraph/,
+    https://www.ardata.fr/ggiraph-book/,
+    https://github.com/davidgohel/ggiraph
 BugReports: https://github.com/davidgohel/ggiraph/issues
 Imports:
     cli,

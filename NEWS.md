@@ -26,6 +26,8 @@ can no longer be hovered or selected.
 - `geom_boxplot_interactive()`: a parameter varying within a box is
 dropped, as 'ggplot2' does.
 - Clearer error messages, naming the function and the wrong argument.
+- The DESCRIPTION file links to the ggiraph book and to the GitHub
+repository, next to the reference website.
 
 ## Issues
 
