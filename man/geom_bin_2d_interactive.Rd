@@ -6,6 +6,8 @@
 \title{Create interactive heatmaps of 2d bin counts}
 \usage{
 geom_bin_2d_interactive(...)
+
+geom_bin2d_interactive(...)
 }
 \arguments{
 \item{...}{arguments passed to base function,

@@ -72,7 +72,6 @@ geom_density_2d_interactive <- function(...) {
 
 #' @export
 #' @rdname geom_density_2d_interactive
-#' @usage NULL
 geom_density2d_interactive <- geom_density_2d_interactive
 
 #' @rdname ggiraph-ggproto
@@ -94,7 +93,6 @@ geom_density_2d_filled_interactive <- function(...) {
 
 #' @export
 #' @rdname geom_density_2d_interactive
-#' @usage NULL
 geom_density2d_filled_interactive <- geom_density_2d_filled_interactive
 
 #' @rdname ggiraph-ggproto

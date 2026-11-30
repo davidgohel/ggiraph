@@ -9,7 +9,11 @@
 \usage{
 geom_density_2d_interactive(...)
 
+geom_density2d_interactive(...)
+
 geom_density_2d_filled_interactive(...)
+
+geom_density2d_filled_interactive(...)
 }
 \arguments{
 \item{...}{arguments passed to base function,

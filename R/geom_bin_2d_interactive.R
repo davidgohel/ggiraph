@@ -18,5 +18,4 @@ geom_bin_2d_interactive <- function(...) {
 
 #' @export
 #' @rdname geom_bin_2d_interactive
-#' @usage NULL
 geom_bin2d_interactive <- geom_bin_2d_interactive
