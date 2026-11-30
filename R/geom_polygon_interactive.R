@@ -1,3 +1,6 @@
+#' @include geom_path_interactive.R
+NULL
+
 #' @title Create interactive polygons
 #'
 #' @description
@@ -20,7 +23,6 @@ geom_polygon_interactive <- function(...) {
 #' @format NULL
 #' @usage NULL
 #' @export
-#' @include geom_path_interactive.R
 GeomInteractivePolygon <- ggproto(
   "GeomInteractivePolygon",
   GeomPolygon,

@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' @title Create interactive annotations
 #'
 #' @description
@@ -12,7 +15,6 @@
 #' @example examples/annotate_interactive.R
 #' @seealso [girafe()], [interactive_parameters], [annotation_raster_interactive()]
 #' @export
-#' @include utils.R
 annotate_interactive <- function(...) {
   layer_interactive(annotate, ...)
 }

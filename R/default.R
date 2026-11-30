@@ -1,4 +1,9 @@
-#' @include girafe_options.R fonts.R utils_css.R
+#' @include girafe_options.R
+#' @include fonts.R
+#' @include utils_css.R
+#' @include utils.R
+NULL
+
 girafe_global <- new.env(parent = emptyenv())
 
 css_default_hover <- girafe_css_bicolor(primary = "orange", secondary = "black")

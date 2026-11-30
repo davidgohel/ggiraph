@@ -1,3 +1,7 @@
+#' @include ipar.R
+#' @include utils.R
+NULL
+
 outlier_ipar <- paste0("outlier.", IPAR_NAMES)
 
 #' @rdname ggiraph-ggproto

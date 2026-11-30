@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' @export
 #' @rdname geom_bar_interactive
 geom_col_interactive <- function(...) {

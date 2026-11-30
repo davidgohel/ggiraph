@@ -1,3 +1,7 @@
+#' @include utils.R
+#' @include geom_path_interactive.R
+NULL
+
 #' @title Create interactive quantile regression
 #'
 #' @description

@@ -1,3 +1,7 @@
+#' @include utils.R
+#' @include geom_polygon_interactive.R
+NULL
+
 #' @title Create interactive 2d contours of a 3d surface
 #'
 #' @description
@@ -30,7 +34,6 @@ GeomInteractiveContour <- ggproto(
 
 #' @export
 #' @rdname geom_contour_interactive
-#' @include geom_polygon_interactive.R
 geom_contour_filled_interactive <- function(...) {
   layer_interactive(geom_contour_filled, ...)
 }

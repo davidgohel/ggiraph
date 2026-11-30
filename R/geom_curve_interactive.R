@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' @rdname geom_segment_interactive
 #' @export
 geom_curve_interactive <- function(...) {

@@ -1,3 +1,6 @@
+#' @include geom_errorbar_interactive.R
+NULL
+
 #' Create interactive horizontal error bars
 #'
 #' @description

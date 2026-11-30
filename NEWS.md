@@ -104,6 +104,9 @@ containing it.
 'ggplot2'.
 - Interactive geoms call the methods of 'ggplot2' instead of copies of
 them. 'dplyr' is only suggested.
+- Each R file declares with `@include` the files its code needs when the
+package loads: the order of the `Collate` field no longer depends on the
+alphabetical order of the files.
 
 # ggiraph 0.9.7
 

@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' @rdname geom_abline_interactive
 #' @examples
 #' # add horizontal interactive reference lines to a ggplot -------

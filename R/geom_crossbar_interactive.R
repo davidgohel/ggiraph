@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' Create interactive vertical intervals: lines, crossbars & errorbars
 #'
 #' @description

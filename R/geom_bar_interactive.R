@@ -1,3 +1,7 @@
+#' @include utils.R
+#' @include geom_rect_interactive.R
+NULL
+
 #' @title Create interactive bars
 #'
 #' @description
@@ -21,7 +25,6 @@ geom_bar_interactive <- function(...) {
 #' @format NULL
 #' @usage NULL
 #' @export
-#' @include geom_rect_interactive.R
 GeomInteractiveBar <- ggproto(
   "GeomInteractiveBar",
   GeomBar,

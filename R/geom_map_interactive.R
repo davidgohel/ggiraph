@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' @title Create interactive polygons from a reference map
 #'
 #' @description

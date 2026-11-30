@@ -1,3 +1,8 @@
+#' @include utils_ggplot2.R
+#' @include utils_ggplot2_performance.R
+#' @include ipar.R
+NULL
+
 #' @importFrom MASS kde2d
 #' @importFrom rlang arg_match is_named %||%
 #' @importFrom rlang check_bool check_number_decimal check_string
@@ -7,12 +12,7 @@
 # extensions do not import: their R CMD check warns ("'::' or ':::' import
 # not declared from"). They call imported functions instead.
 #' @importFrom cli cli_abort cli_warn
-# Include generic helpers from ggplot2
-#' @include utils_ggplot2.R
-#' @include utils_ggplot2_performance.R
-
-# Include parameters
-#' @include ipar.R
+NULL
 
 #' Encodes the attribute value designated for tooltip
 #' @importFrom htmltools htmlEscape

@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' @title Create interactive sf objects
 #'
 #' @description

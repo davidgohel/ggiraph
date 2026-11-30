@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' @title Create interactive raster rectangles
 #'
 #' @description

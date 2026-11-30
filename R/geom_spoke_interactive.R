@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' @title Create interactive line segments
 #' parameterised by location, direction and distance
 #'

@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' @rdname geom_text_interactive
 #' @examples
 #' # add interactive labels to a ggplot -------

@@ -1,3 +1,6 @@
+#' @include geom_polygon_interactive.R
+NULL
+
 #' @title Create interactive rectangles
 #'
 #' @description
@@ -27,7 +30,6 @@ geom_rect_interactive <- function(...) {
 #' @format NULL
 #' @usage NULL
 #' @export
-#' @include geom_polygon_interactive.R
 GeomInteractiveRect <- ggproto(
   "GeomInteractiveRect",
   GeomRect,

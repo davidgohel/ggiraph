@@ -1,3 +1,6 @@
+#' @include utils.R
+NULL
+
 #' @rdname geom_crossbar_interactive
 #' @export
 geom_linerange_interactive <- function(...) {

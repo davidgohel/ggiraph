@@ -1,3 +1,8 @@
+#' @include utils.R
+#' @include geom_path_interactive.R
+#' @include geom_polygon_interactive.R
+NULL
+
 #' @title Create interactive contours of a 2d density estimate
 #'
 #' @description
