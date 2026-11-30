@@ -1,7 +1,7 @@
 Type: Package
 Package: ggiraph
 Title: Make 'ggplot2' Graphics Interactive
-Version: 0.9.8.049
+Version: 0.9.8.050
 Authors@R: c(
     person("David", "Gohel", , "david.gohel@ardata.fr", role = c("aut", "cre")),
     person("Panagiotis", "Skintzos", , "sigmapi@posteo.net", role = "aut"),
@@ -50,7 +50,6 @@ Suggests:
     knitr,
     maps,
     quantreg,
-    rmarkdown,
     sf (>= 1.0),
     shiny,
     testthat (>= 3.0.0),
@@ -59,8 +58,6 @@ Suggests:
 LinkingTo: 
     Rcpp,
     systemfonts
-VignetteBuilder: 
-    knitr
 Config/roxygen2/version: 8.1.1
 Config/testthat/edition: 3
 Config/covr/full_traversal: true
@@ -124,6 +121,7 @@ Collate:
     'geom_tile_interactive.R'
     'geom_violin_interactive.R'
     'geom_vline_interactive.R'
+    'ggiraph-package.R'
     'ggiraph.R'
     'girafe.R'
     'girafe_class.R'

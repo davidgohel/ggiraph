@@ -26,6 +26,7 @@ home:
 reference:
   - title: Make ggplot2 Graphics Interactive
     contents:
+    - ggiraph-package
     - girafe
     - interactive_parameters
   - title: Customize girafe animations

@@ -1,13 +1,6 @@
-#' @title Create a ggiraph object (defunct)
-#'
-#' @description Create an interactive graphic to be used in a web browser.
-#'
-#' This function is now defunct, users should
-#' now use function [girafe()].
-#'
-#' @param ... unused
+# Defunct, use girafe(). Documented by the alias `ggiraph` of the
+# package help page, so that ?ggiraph opens the package help.
 #' @export
-#' @keywords internal
 ggiraph <- function(...) {
   .Defunct(new = "girafe")
 }

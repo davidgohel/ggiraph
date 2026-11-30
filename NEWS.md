@@ -28,6 +28,8 @@ dropped, as 'ggplot2' does.
 - Clearer error messages, naming the function and the wrong argument.
 - The DESCRIPTION file links to the ggiraph book and to the GitHub
 repository, next to the reference website.
+- The 'Overview' vignette, a single link, is replaced by a help page of
+the package, `?ggiraph`, that links to the book and to the reference.
 
 ## Issues
 
