@@ -126,6 +126,13 @@ Other:
   ‘ggplot2’.
 - Interactive geoms call the methods of ‘ggplot2’ instead of copies of
   them. ‘dplyr’ is only suggested.
+- The aliases
+  [`geom_bin2d_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_bin_2d_interactive.md),
+  [`geom_density2d_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_density_2d_interactive.md)
+  and
+  [`geom_density2d_filled_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_density_2d_interactive.md)
+  have a usage line in their help page (R-devel reports exported
+  functions without usage information).
 - Each R file declares with `@include` the files its code needs when the
   package loads: the order of the `Collate` field no longer depends on
   the alphabetical order of the files.

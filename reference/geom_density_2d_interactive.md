@@ -11,7 +11,11 @@ See the documentation for those functions for more details.
 ``` r
 geom_density_2d_interactive(...)
 
+geom_density2d_interactive(...)
+
 geom_density_2d_filled_interactive(...)
+
+geom_density2d_filled_interactive(...)
 ```
 
 ## Arguments

@@ -8,6 +8,8 @@ See the documentation for those functions for more details.
 
 ``` r
 geom_bin_2d_interactive(...)
+
+geom_bin2d_interactive(...)
 ```
 
 ## Arguments
