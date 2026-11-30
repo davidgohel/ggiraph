@@ -66,6 +66,7 @@
   [`geom_col_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_bar_interactive.md)
   : Create interactive bars
 - [`geom_bin_2d_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_bin_2d_interactive.md)
+  [`geom_bin2d_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_bin_2d_interactive.md)
   : Create interactive heatmaps of 2d bin counts
 - [`geom_boxplot_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_boxplot_interactive.md)
   : Create interactive boxplot
@@ -80,7 +81,9 @@
   [`geom_pointrange_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_crossbar_interactive.md)
   : Create interactive vertical intervals: lines, crossbars & errorbars
 - [`geom_density_2d_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_density_2d_interactive.md)
+  [`geom_density2d_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_density_2d_interactive.md)
   [`geom_density_2d_filled_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_density_2d_interactive.md)
+  [`geom_density2d_filled_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_density_2d_interactive.md)
   : Create interactive contours of a 2d density estimate
 - [`geom_density_interactive()`](https://davidgohel.github.io/ggiraph/dev/reference/geom_density_interactive.md)
   : Create interactive smoothed density estimates
