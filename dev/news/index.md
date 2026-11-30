@@ -38,6 +38,10 @@
 - Clearer error messages, naming the function and the wrong argument.
 - The DESCRIPTION file links to the ggiraph book and to the GitHub
   repository, next to the reference website.
+- The ‘Overview’ vignette, a single link, is replaced by a help page of
+  the package,
+  [`?ggiraph`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraph-package.md),
+  that links to the book and to the reference.
 
 ### Issues
 
@@ -394,7 +398,7 @@ CRAN release: 2025-01-08
 ### Changes
 
 - defunct
-  [`ggiraph()`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraph.md),
+  [`ggiraph()`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraph-package.md),
   [`ggiraphOutput()`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraphOutput.md)
   and
   [`renderggiraph()`](https://davidgohel.github.io/ggiraph/dev/reference/renderggiraph.md).
@@ -455,7 +459,7 @@ CRAN release: 2023-03-17
 ### Changes
 
 - deprecation of
-  [`ggiraph()`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraph.md),
+  [`ggiraph()`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraph-package.md),
   [`ggiraphOutput()`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraphOutput.md)
   and
   [`renderggiraph()`](https://davidgohel.github.io/ggiraph/dev/reference/renderggiraph.md).
@@ -762,7 +766,7 @@ CRAN release: 2018-09-27
   and
   [`girafe_options()`](https://davidgohel.github.io/ggiraph/dev/reference/girafe_options.md)
   to be used instead of function
-  [`ggiraph()`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraph.md).
+  [`ggiraph()`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraph-package.md).
   It is more convenient to use when customization is needed.
 
 ### Enhancement

@@ -1,6 +1,4 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
-<url><loc>https://davidgohel.github.io/ggiraph/dev/articles/index.html</loc></url>
-<url><loc>https://davidgohel.github.io/ggiraph/dev/articles/overview.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/dev/authors.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/dev/index.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/dev/news/index.html</loc></url>
@@ -42,7 +40,7 @@
 <url><loc>https://davidgohel.github.io/ggiraph/dev/reference/geom_text_repel_interactive.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/dev/reference/geom_violin_interactive.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/dev/reference/ggiraph-ggproto.html</loc></url>
-<url><loc>https://davidgohel.github.io/ggiraph/dev/reference/ggiraph.html</loc></url>
+<url><loc>https://davidgohel.github.io/ggiraph/dev/reference/ggiraph-package.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/dev/reference/ggiraphOutput.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/dev/reference/girafe.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/dev/reference/girafeOutput.html</loc></url>

@@ -2,6 +2,9 @@
 
 ## Make ggplot2 Graphics Interactive
 
+- [`ggiraph-package`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraph-package.md)
+  [`ggiraph`](https://davidgohel.github.io/ggiraph/dev/reference/ggiraph-package.md)
+  : ggiraph: Make 'ggplot2' Graphics Interactive
 - [`girafe()`](https://davidgohel.github.io/ggiraph/dev/reference/girafe.md)
   : Create a girafe object
 - [`interactive_parameters`](https://davidgohel.github.io/ggiraph/dev/reference/interactive_parameters.md)

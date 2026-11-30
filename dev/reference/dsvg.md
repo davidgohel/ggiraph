@@ -90,6 +90,6 @@ fileout <- tempfile(fileext = ".svg")
 dsvg(file = fileout)
 plot(rnorm(10), main="Simple Example", xlab = "", ylab = "")
 dev.off()
-#> agg_record_1f0a846aabf 
-#>                      2 
+#> agg_record_1da3609b7ad2 
+#>                       2 
 ```
