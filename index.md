@@ -37,12 +37,28 @@ elements**, via the following aesthetics:
   elements from the server part; each selection is available as a
   reactive value.
 
-![](reference/figures/image_girafe.png)
+![A scatter plot and a bar chart of penguins made interactive with
+ggiraph: the mouse is over a Gentoo penguin, the Gentoo points and bars
+of both plots are highlighted and a tooltip summarises the
+species](reference/figures/image_girafe.svg)
+
+A scatter plot and a bar chart of penguins made interactive with
+ggiraph: the mouse is over a Gentoo penguin, the Gentoo points and bars
+of both plots are highlighted and a tooltip summarises the species
 
 > Under the hood, [ggiraph](https://davidgohel.github.io/ggiraph/) is an
 > htmlwidget and a ggplot2 extension. It allows graphics to be
 > interactive, by exporting them as SVG documents and using special
 > attributes on the various elements.
+
+### Documentation
+
+- The [ggiraph book](https://www.ardata.fr/ggiraph-book/) is the guide:
+  how to make graphics interactive, customize them and use them with
+  Shiny, with interactive examples to try.
+- The [function
+  reference](https://davidgohel.github.io/ggiraph/reference/) documents
+  every function and argument.
 
 ## Usage
 
@@ -76,10 +92,16 @@ girafe(ggobj = gg_point)
 
 - If used within a shiny application, elements associated with an id
   (`data_id`) can be selected and manipulated on client and server
-  sides. The list of selected values will be stored in in a reactive
-  value named `[shiny_id]_selected`.
+  sides. The list of selected values will be stored in a reactive value
+  named `[shiny_id]_selected`.
 
-![](reference/figures/shiny_girafe.png)
+![Diagram: points selected with the lasso in the browser are sent to the
+server as input\$plot_selected; the server uses them and can set the
+selection back](reference/figures/shiny_selection.svg)
+
+Diagram: points selected with the lasso in the browser are sent to the
+server as `input$plot_selected`; the server uses them and can set the
+selection back
 
 ### Available interactive layers
 
@@ -116,10 +138,6 @@ install.packages("ggiraph")
 
 ## Resources
 
-### Online documentation
-
-The help pages are located at <https://davidgohel.github.io/ggiraph/>.
-
 ### Getting help
 
 If you have questions about how to use the package, visit Stackoverflow
@@ -132,8 +150,8 @@ read them and answer when possible.
 ### Bug reports
 
 Bugs are reported through [GitHub
-issues](https://github.com/davidgohel/rvg/issues/new/choose). The issue
-form requires a reproducible example (a
+issues](https://github.com/davidgohel/ggiraph/issues/new/choose). The
+issue form requires a reproducible example (a
 [reprex](https://reprex.tidyverse.org/)) and the output of
 [`sessionInfo()`](https://rdrr.io/r/utils/sessionInfo.html); reports
 missing these elements are closed without further response. The more
@@ -141,7 +159,7 @@ reproducible your report, the more time can go into investigating the
 bug rather than reconstructing it.
 
 For usage questions (“how do I do X with ggiraph”), please read
-<https://ardata.fr/ggiraph-book/> or ask on [Stack
+<https://www.ardata.fr/ggiraph-book/> or ask on [Stack
 Overflow](https://stackoverflow.com/questions/tagged/r) with the `[r]`
 tag instead.
 

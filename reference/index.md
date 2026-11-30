@@ -2,6 +2,9 @@
 
 ## Make ggplot2 Graphics Interactive
 
+- [`ggiraph-package`](https://davidgohel.github.io/ggiraph/reference/ggiraph-package.md)
+  [`ggiraph`](https://davidgohel.github.io/ggiraph/reference/ggiraph-package.md)
+  : ggiraph: Make 'ggplot2' Graphics Interactive
 - [`girafe()`](https://davidgohel.github.io/ggiraph/reference/girafe.md)
   : Create a girafe object
 - [`interactive_parameters`](https://davidgohel.github.io/ggiraph/reference/interactive_parameters.md)
@@ -83,8 +86,6 @@
   : Create interactive smoothed density estimates
 - [`geom_dotplot_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_dotplot_interactive.md)
   : Create interactive dot plots
-- [`geom_errorbarh_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_errorbarh_interactive.md)
-  : Create interactive horizontal error bars
 - [`geom_hex_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_hex_interactive.md)
   : Create interactive hexagonal heatmaps
 - [`geom_freqpoly_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_histogram_interactive.md)
@@ -202,12 +203,21 @@
   [`scale_linetype_discrete_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linetype_interactive.md)
   [`scale_linetype_binned_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linetype_interactive.md)
   : Create interactive scales for line patterns
+- [`scale_linewidth_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linewidth_interactive.md)
+  [`scale_linewidth_continuous_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linewidth_interactive.md)
+  [`scale_linewidth_discrete_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linewidth_interactive.md)
+  [`scale_linewidth_binned_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linewidth_interactive.md)
+  [`scale_linewidth_date_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linewidth_interactive.md)
+  [`scale_linewidth_datetime_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linewidth_interactive.md)
+  [`scale_linewidth_ordinal_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linewidth_interactive.md)
+  : Create interactive scales for line width
 - [`scale_colour_manual_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_manual_interactive.md)
   [`scale_color_manual_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_manual_interactive.md)
   [`scale_fill_manual_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_manual_interactive.md)
   [`scale_size_manual_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_manual_interactive.md)
   [`scale_shape_manual_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_manual_interactive.md)
   [`scale_linetype_manual_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_manual_interactive.md)
+  [`scale_linewidth_manual_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_manual_interactive.md)
   [`scale_alpha_manual_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_manual_interactive.md)
   [`scale_discrete_manual_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_manual_interactive.md)
   : Create your own interactive discrete scale
@@ -309,5 +319,3 @@
 
 - [`dsvg()`](https://davidgohel.github.io/ggiraph/reference/dsvg.md) :
   SVG Graphics Driver
-- [`dsvg_view()`](https://davidgohel.github.io/ggiraph/reference/dsvg_view.md)
-  : Run plotting code and view svg in RStudio Viewer or web broswer.

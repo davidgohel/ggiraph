@@ -1,7 +1,5 @@
 <urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
 <url><loc>https://davidgohel.github.io/ggiraph/404.html</loc></url>
-<url><loc>https://davidgohel.github.io/ggiraph/articles/index.html</loc></url>
-<url><loc>https://davidgohel.github.io/ggiraph/articles/overview.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/authors.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/index.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/news/index.html</loc></url>
@@ -43,7 +41,7 @@
 <url><loc>https://davidgohel.github.io/ggiraph/reference/geom_text_repel_interactive.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/reference/geom_violin_interactive.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/reference/ggiraph-ggproto.html</loc></url>
-<url><loc>https://davidgohel.github.io/ggiraph/reference/ggiraph.html</loc></url>
+<url><loc>https://davidgohel.github.io/ggiraph/reference/ggiraph-package.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/reference/ggiraphOutput.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/reference/girafe.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/reference/girafeOutput.html</loc></url>
@@ -88,6 +86,7 @@
 <url><loc>https://davidgohel.github.io/ggiraph/reference/scale_colour_steps_interactive.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/reference/scale_gradient_interactive.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/reference/scale_linetype_interactive.html</loc></url>
+<url><loc>https://davidgohel.github.io/ggiraph/reference/scale_linewidth_interactive.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/reference/scale_manual_interactive.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/reference/scale_shape_interactive.html</loc></url>
 <url><loc>https://davidgohel.github.io/ggiraph/reference/scale_size_interactive.html</loc></url>

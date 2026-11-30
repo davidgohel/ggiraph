@@ -1,6 +1,138 @@
 # Changelog
 
+## ggiraph 0.9.8
+
+### Features
+
+- New `scale_linewidth_*_interactive()` scales.
+- The png downloaded from the toolbar is twice the size of the svg, for
+  a sharper image: `opts_toolbar(pngscale = )` changes this factor.
+- Options now combine argument by argument, whether they come from
+  [`set_girafe_defaults()`](https://davidgohel.github.io/ggiraph/reference/set_girafe_defaults.md),
+  `girafe(options = )` or
+  [`girafe_options()`](https://davidgohel.github.io/ggiraph/reference/girafe_options.md):
+  `opts_tooltip(offx = 0)` keeps the css of your defaults
+  ([\#328](https://github.com/davidgohel/ggiraph/issues/328)). An
+  `opts_*()` object only keeps the arguments you give it, and prints
+  nicely.
+
+### Changes
+
+- `girafe(fonts = )` is deprecated, use `font_set`. So are
+  [`dsvg_view()`](https://davidgohel.github.io/ggiraph/reference/dsvg_view.md)
+  and the `fonts` argument of
+  [`set_girafe_defaults()`](https://davidgohel.github.io/ggiraph/reference/set_girafe_defaults.md).
+- [`geom_errorbarh_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_errorbarh_interactive.md)
+  is deprecated, as in ‘ggplot2’ 4.0: use
+  `geom_errorbar_interactive(orientation = "y")`.
+- [`girafe()`](https://davidgohel.github.io/ggiraph/reference/girafe.md)
+  checks by default that the fonts are installed, and warns instead of
+  failing.
+- A missing (`NA`) interactive value writes no attribute: such elements
+  can no longer be hovered or selected.
+- Hover and selection css no longer fill lines, unless asked with the
+  `line` argument of
+  [`girafe_css()`](https://davidgohel.github.io/ggiraph/reference/girafe_css.md).
+- [`geom_boxplot_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_boxplot_interactive.md):
+  a parameter varying within a box is dropped, as ‘ggplot2’ does.
+- Clearer error messages, naming the function and the wrong argument.
+- The DESCRIPTION file links to the ggiraph book and to the GitHub
+  repository, next to the reference website.
+- The ‘Overview’ vignette, a single link, is replaced by a help page of
+  the package,
+  [`?ggiraph`](https://davidgohel.github.io/ggiraph/reference/ggiraph-package.md),
+  that links to the book and to the reference.
+
+### Issues
+
+Interactive geoms now draw like their ‘ggplot2’ 4.0 counterparts:
+
+- gradient and pattern fills, polar coordinates;
+- [`geom_boxplot_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_boxplot_interactive.md):
+  `quantile.type`, horizontal outliers, factors and dates;
+- [`geom_errorbar_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_crossbar_interactive.md),
+  [`geom_crossbar_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_crossbar_interactive.md):
+  orientation and missing linetype;
+- [`geom_path_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_path_interactive.md),
+  [`geom_step_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_path_interactive.md),
+  [`geom_segment_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_segment_interactive.md):
+  arrows, line ends, `orientation`, lines with varying colour;
+- [`geom_hline_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_abline_interactive.md),
+  [`geom_vline_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_abline_interactive.md),
+  [`geom_abline_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_abline_interactive.md),
+  [`geom_sf_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_sf_interactive.md):
+  arguments of ‘ggplot2’ 4.0;
+- ribbons, areas and densities with `outline.type = "full"`, and violin
+  quantile lines, get their attributes.
+- [`geom_bar_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_bar_interactive.md)
+  uses `lineend` and `linejoin`.
+- Polygons cut by a missing value, segments with a blank linetype and
+  paths with arrows at both ends keep their attributes on the right
+  elements.
+- [`geom_sf_interactive()`](https://davidgohel.github.io/ggiraph/reference/geom_sf_interactive.md)
+  no longer draws arrows on a layer mixing lines with other geometries,
+  as ‘ggplot2’ does.
+- Lines react to the mouse on their stroke only: the area they enclose
+  caught the hover, and hid the elements drawn inside it.
+- The zoom button of the toolbar shows its state again (active colour,
+  “deactivate” title) when clicked, and `opts_zoom(default_on = TRUE)`
+  activates the button of its own graphic, not the first one of the
+  page.
+- `hover_nearest = TRUE` works without a `tooltip`: the nearest element
+  was only searched when a tooltip listened to the mouse moves.
+- A graphic is drawn in a Shiny output whose id contains a dot
+  (`girafeOutput("my.plot")`): the output stayed empty.
+
+Legends and themes:
+
+- [`guide_coloursteps_interactive()`](https://davidgohel.github.io/ggiraph/reference/guide_coloursteps_interactive.md)
+  draws one rectangle per class, like ‘ggplot2’.
+- Binned guides (bins and coloursteps): each class takes the value of
+  its lower bound, also with `reverse = TRUE`. Give one value per class,
+  or one per break.
+- [`guide_colourbar_interactive()`](https://davidgohel.github.io/ggiraph/reference/guide_colourbar_interactive.md):
+  the bar takes a single value.
+- [`guide_bins_interactive()`](https://davidgohel.github.io/ggiraph/reference/guide_bins_interactive.md)
+  accepts labels given as a vector.
+- A function given to an interactive scale receives the breaks as
+  `labels` does: dates on a date scale, 100 rather than 2 on a log
+  scale. The names of a vector are matched with these values too, and a
+  name matching no break gives a warning.
+- Interactive theme elements keep their attributes when another element
+  is added over them.
+- Labels with `parse = TRUE` keep their attributes.
+
+Fonts:
+
+- Font checks read the fonts drawn in the SVG: they now see the fonts of
+  [`theme_set()`](https://ggplot2.tidyverse.org/reference/get_theme.html),
+  [`element_geom()`](https://ggplot2.tidyverse.org/reference/element.html),
+  the `family` aesthetic, and graphics given with `code`.
+- `check_fonts_dependencies` reads dependencies declared with
+  `package =`, stylesheets given as a list and font names without
+  quotes, and ignores case.
+
+Other:
+
+- [`girafe_class_add()`](https://davidgohel.github.io/ggiraph/reference/girafe_class.md)
+  and friends: a single id no longer targets the ids containing it.
+- A single interactive value applies to all the elements of a grob.
+- `opts_zoom(min = 0.2)` is accepted.
+- Single quotes in `onclick` code and ids are kept.
+
+### Internals
+
+- Tests use ‘testthat’; geom tests compare the SVG with the one of
+  ‘ggplot2’.
+- Interactive geoms call the methods of ‘ggplot2’ instead of copies of
+  them. ‘dplyr’ is only suggested.
+- Each R file declares with `@include` the files its code needs when the
+  package loads: the order of the `Collate` field no longer depends on
+  the alphabetical order of the files.
+
 ## ggiraph 0.9.7
+
+CRAN release: 2026-11-19
 
 ### Features
 
@@ -268,7 +400,7 @@ CRAN release: 2025-01-08
 ### Changes
 
 - defunct
-  [`ggiraph()`](https://davidgohel.github.io/ggiraph/reference/ggiraph.md),
+  [`ggiraph()`](https://davidgohel.github.io/ggiraph/reference/ggiraph-package.md),
   [`ggiraphOutput()`](https://davidgohel.github.io/ggiraph/reference/ggiraphOutput.md)
   and
   [`renderggiraph()`](https://davidgohel.github.io/ggiraph/reference/renderggiraph.md).
@@ -329,7 +461,7 @@ CRAN release: 2023-03-17
 ### Changes
 
 - deprecation of
-  [`ggiraph()`](https://davidgohel.github.io/ggiraph/reference/ggiraph.md),
+  [`ggiraph()`](https://davidgohel.github.io/ggiraph/reference/ggiraph-package.md),
   [`ggiraphOutput()`](https://davidgohel.github.io/ggiraph/reference/ggiraphOutput.md)
   and
   [`renderggiraph()`](https://davidgohel.github.io/ggiraph/reference/renderggiraph.md).
@@ -636,7 +768,7 @@ CRAN release: 2018-09-27
   and
   [`girafe_options()`](https://davidgohel.github.io/ggiraph/reference/girafe_options.md)
   to be used instead of function
-  [`ggiraph()`](https://davidgohel.github.io/ggiraph/reference/ggiraph.md).
+  [`ggiraph()`](https://davidgohel.github.io/ggiraph/reference/ggiraph-package.md).
   It is more convenient to use when customization is needed.
 
 ### Enhancement

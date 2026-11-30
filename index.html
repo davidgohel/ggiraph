@@ -7,7 +7,7 @@
 <title>Make ggplot2 Graphics Interactive • ggiraph package</title>
 <script src="deps/jquery-3.6.0/jquery-3.6.0.min.js"></script><meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
 <link href="deps/bootstrap-5.3.8/bootstrap.min.css" rel="stylesheet">
-<script src="deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="deps/Open_Sans-0.4.10/font.css" rel="stylesheet">
+<script src="deps/bootstrap-5.3.8/bootstrap.bundle.min.js"></script><link href="deps/Open_Sans-0.5.0/font.css" rel="stylesheet">
 <link href="deps/font-awesome-6.5.2/css/all.min.css" rel="stylesheet">
 <link href="deps/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet">
 <script src="deps/headroom-0.11.0/headroom.min.js"></script><script src="deps/headroom-0.11.0/jQuery.headroom.min.js"></script><script src="deps/bootstrap-toc-1.0.1/bootstrap-toc.min.js"></script><script src="deps/clipboard.js-2.0.11/clipboard.min.js"></script><script src="deps/search-1.0.0/autocomplete.jquery.min.js"></script><script src="deps/search-1.0.0/fuse.min.js"></script><script src="deps/search-1.0.0/mark.min.js"></script><!-- pkgdown --><script src="pkgdown.js"></script><meta property="og:title" content="Make ggplot2 Graphics Interactive">
@@ -23,7 +23,7 @@
 
     <a class="navbar-brand me-2" href="index.html">ggiraph package</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.9.7</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Released version">0.9.8</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -70,10 +70,20 @@
 <li>You want to provide your readers with more information than the basic information available; you can display a tooltip when the user’s mouse is on a graphical element, you can also visually animate elements with the same attribute when the mouse passes over a graphical element, and finally you can link a JavaScript action to the click, such as opening a hypertext link.</li>
 <li>You want to allow users of a Shiny application to select graphical elements; for example, you can make the points of a scatter plot selectable and available as a reactive value from the server part of your application. With Shiny, <a href="https://davidgohel.github.io/ggiraph/">ggiraph</a> allows interaction with graph elements, legends elements, titles and ggplot theme elements from the server part; each selection is available as a reactive value.</li>
 </ul>
-<p><img src="reference/figures/image_girafe.png"></p>
+<div class="float">
+<img src="reference/figures/image_girafe.svg" alt="A scatter plot and a bar chart of penguins made interactive with ggiraph: the mouse is over a Gentoo penguin, the Gentoo points and bars of both plots are highlighted and a tooltip summarises the species"><div class="figcaption">A scatter plot and a bar chart of penguins made interactive with ggiraph: the mouse is over a Gentoo penguin, the Gentoo points and bars of both plots are highlighted and a tooltip summarises the species</div>
+</div>
 <blockquote>
 <p>Under the hood, <a href="https://davidgohel.github.io/ggiraph/">ggiraph</a> is an htmlwidget and a ggplot2 extension. It allows graphics to be interactive, by exporting them as SVG documents and using special attributes on the various elements.</p>
 </blockquote>
+</div>
+<div class="section level3">
+<h3 id="documentation">Documentation<a class="anchor" aria-label="anchor" href="#documentation"></a>
+</h3>
+<ul>
+<li>The <a href="https://www.ardata.fr/ggiraph-book/" class="external-link">ggiraph book</a> is the guide: how to make graphics interactive, customize them and use them with Shiny, with interactive examples to try.</li>
+<li>The <a href="https://davidgohel.github.io/ggiraph/reference/">function reference</a> documents every function and argument.</li>
+</ul>
 </div>
 </div>
 <div class="section level2">
@@ -104,9 +114,11 @@
 <h3 id="with-shiny">With Shiny<a class="anchor" aria-label="anchor" href="#with-shiny"></a>
 </h3>
 <ul>
-<li>If used within a shiny application, elements associated with an id (<code>data_id</code>) can be selected and manipulated on client and server sides. The list of selected values will be stored in in a reactive value named <code>[shiny_id]_selected</code>.</li>
+<li>If used within a shiny application, elements associated with an id (<code>data_id</code>) can be selected and manipulated on client and server sides. The list of selected values will be stored in a reactive value named <code>[shiny_id]_selected</code>.</li>
 </ul>
-<p><img src="reference/figures/shiny_girafe.png"></p>
+<div class="float">
+<img src="reference/figures/shiny_selection.svg" alt="Diagram: points selected with the lasso in the browser are sent to the server as input$plot_selected; the server uses them and can set the selection back"><div class="figcaption">Diagram: points selected with the lasso in the browser are sent to the server as <code>input$plot_selected</code>; the server uses them and can set the selection back</div>
+</div>
 </div>
 <div class="section level3">
 <h3 id="available-interactive-layers">Available interactive layers<a class="anchor" aria-label="anchor" href="#available-interactive-layers"></a>
@@ -133,11 +145,6 @@
 <h2 id="resources">Resources<a class="anchor" aria-label="anchor" href="#resources"></a>
 </h2>
 <div class="section level3">
-<h3 id="online-documentation">Online documentation<a class="anchor" aria-label="anchor" href="#online-documentation"></a>
-</h3>
-<p>The help pages are located at <a href="https://davidgohel.github.io/ggiraph/" class="uri">https://davidgohel.github.io/ggiraph/</a>.</p>
-</div>
-<div class="section level3">
 <h3 id="getting-help">Getting help<a class="anchor" aria-label="anchor" href="#getting-help"></a>
 </h3>
 <p>If you have questions about how to use the package, visit Stackoverflow and use tags <code>ggiraph</code> and <code>r</code> <a href="https://stackoverflow.com/questions/tagged/ggiraph+r" class="external-link">Stackoverflow link</a>! We usually read them and answer when possible.</p>
@@ -149,8 +156,8 @@
 <div class="section level3">
 <h3 id="bug-reports">Bug reports<a class="anchor" aria-label="anchor" href="#bug-reports"></a>
 </h3>
-<p>Bugs are reported through <a href="https://github.com/davidgohel/rvg/issues/new/choose" class="external-link">GitHub issues</a>. The issue form requires a reproducible example (a <a href="https://reprex.tidyverse.org/" class="external-link">reprex</a>) and the output of <code><a href="https://rdrr.io/r/utils/sessionInfo.html" class="external-link">sessionInfo()</a></code>; reports missing these elements are closed without further response. The more reproducible your report, the more time can go into investigating the bug rather than reconstructing it.</p>
-<p>For usage questions (“how do I do X with ggiraph”), please read <a href="https://ardata.fr/ggiraph-book/" class="external-link uri">https://ardata.fr/ggiraph-book/</a> or ask on <a href="https://stackoverflow.com/questions/tagged/r" class="external-link">Stack Overflow</a> with the <code>[r]</code> tag instead.</p>
+<p>Bugs are reported through <a href="https://github.com/davidgohel/ggiraph/issues/new/choose" class="external-link">GitHub issues</a>. The issue form requires a reproducible example (a <a href="https://reprex.tidyverse.org/" class="external-link">reprex</a>) and the output of <code><a href="https://rdrr.io/r/utils/sessionInfo.html" class="external-link">sessionInfo()</a></code>; reports missing these elements are closed without further response. The more reproducible your report, the more time can go into investigating the bug rather than reconstructing it.</p>
+<p>For usage questions (“how do I do X with ggiraph”), please read <a href="https://www.ardata.fr/ggiraph-book/" class="external-link uri">https://www.ardata.fr/ggiraph-book/</a> or ask on <a href="https://stackoverflow.com/questions/tagged/r" class="external-link">Stack Overflow</a> with the <code>[r]</code> tag instead.</p>
 </div>
 <div class="section level3">
 <h3 id="pull-requests">Pull requests<a class="anchor" aria-label="anchor" href="#pull-requests"></a>

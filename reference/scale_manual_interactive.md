@@ -6,6 +6,7 @@ These scales are based on
 [`ggplot2::scale_size_manual()`](https://ggplot2.tidyverse.org/reference/scale_manual.html),
 [`ggplot2::scale_shape_manual()`](https://ggplot2.tidyverse.org/reference/scale_manual.html),
 [`ggplot2::scale_linetype_manual()`](https://ggplot2.tidyverse.org/reference/scale_manual.html),
+[`ggplot2::scale_linewidth_manual()`](https://ggplot2.tidyverse.org/reference/scale_manual.html),
 [`ggplot2::scale_alpha_manual()`](https://ggplot2.tidyverse.org/reference/scale_manual.html)
 and
 [`ggplot2::scale_discrete_manual()`](https://ggplot2.tidyverse.org/reference/scale_manual.html).
@@ -25,6 +26,8 @@ scale_size_manual_interactive(...)
 scale_shape_manual_interactive(...)
 
 scale_linetype_manual_interactive(...)
+
+scale_linewidth_manual_interactive(...)
 
 scale_alpha_manual_interactive(...)
 
@@ -61,18 +64,33 @@ respectively, if it's not already.
 
 The length of each scale interactive parameter vector should match the
 length of the breaks. It can also be a named vector, where each name
-should correspond to the same break name. It can also be defined as
-function that takes the breaks as input and returns a named or unnamed
-vector of values as output.
+should correspond to the same break name (a date on a date scale, a
+value of the data on a transformed scale). The breaks without a name
+keep their own value, as `labels` does in 'ggplot2'; a name that matches
+no break is ignored, with a warning. It can also be defined as function
+that takes the breaks as input and returns a named or unnamed vector of
+values as output.
 
-For binned guides like `bins` and `coloursteps` the breaks include the
-label breaks and the limits. The number of bins will be one less than
-the number of breaks and the interactive parameters can be constructed
-for each bin separately (look at the examples). For `colourbar` guide in
-raster mode, the breaks vector, is scalar 1 always, meaning the
-interactive parameters should be scalar too. For `colourbar` guide in
-non-raster mode, the bar is drawn using rectangles, and the breaks are
-the midpoints of each rectangle.
+The interactive parameters follow what 'ggplot2' draws: one value per
+key drawn in the legend.
+
+For the `bins` and `coloursteps` guides the breaks include the label
+breaks and the limits, sorted in increasing order, also with
+`reverse = TRUE`. There is one class (one key, or one rectangle) less
+than breaks: a vector or a function can give one value per class or one
+per break, and each class takes the value of its lower bound (a single
+value is given to every class). The interactive parameters can be
+constructed for each class separately (look at the examples).
+
+The `colourbar` guide (with the default `display = "raster"` or with
+`display = "gradient"`) draws the bar as a single element: each
+interactive parameter must be a single value, given for the whole bar
+(e.g. `data_id = "bar"`). A function still receives the breaks of the
+scale, the ones labelled in the legend, and must return a single value
+(e.g. `data_id = function(breaks) paste(breaks, collapse = "-")`);
+several values give a warning and the parameter is not set. With
+`display = "rectangles"`, the `colourbar` guide draws one rectangle per
+colour and the breaks are the midpoints of each rectangle.
 
 The interactive parameters here, give interactivity only to the key
 elements of the guide.
@@ -96,6 +114,7 @@ Other interactive scale:
 [`scale_colour_steps_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_colour_steps_interactive.md),
 [`scale_gradient_interactive`](https://davidgohel.github.io/ggiraph/reference/scale_gradient_interactive.md),
 [`scale_linetype_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linetype_interactive.md),
+[`scale_linewidth_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_linewidth_interactive.md),
 [`scale_shape_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_shape_interactive.md),
 [`scale_size_interactive()`](https://davidgohel.github.io/ggiraph/reference/scale_size_interactive.md),
 [`scale_viridis_interactive`](https://davidgohel.github.io/ggiraph/reference/scale_viridis_interactive.md)

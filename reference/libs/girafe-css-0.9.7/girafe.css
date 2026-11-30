@@ -167,6 +167,12 @@
   pointer-events: all;
 }
 
+/* lines react on their stroke only: with `all`, the area closed by a
+   polyline (never filled by dsvg) would catch the mouse */
+.ggiraph-svg .ggiraph-svg-rootg polyline[id] {
+  pointer-events: visibleStroke;
+}
+
 /* fullscreen modal styles */
 .ggiraph-fullscreen-modal {
   position: fixed;
