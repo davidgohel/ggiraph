@@ -51,3 +51,28 @@ jobs:
       - uses: r-lib/actions/check-r-package@v2
         with:
           upload-snapshots: true
+
+  # The CRAN Fedora machines have Noto Color Emoji as a COLRv1 font (vector
+  # glyphs, no bitmaps), unlike Ubuntu and macOS: ggiraph 0.9.8 failed there.
+  fedora:
+    runs-on: ubuntu-latest
+    if: "!contains(github.event.head_commit.message, 'ci skip')"
+    name: fedora (devel, all)
+    container:
+      image: ghcr.io/r-hub/containers/gcc16:latest
+    env:
+      GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Install a colour emoji font (COLRv1 on Fedora)
+        run: dnf install -y google-noto-color-emoji-fonts
+
+      - uses: r-lib/actions/setup-r-dependencies@v2
+        with:
+          extra-packages: any::rcmdcheck, any::testthat
+
+      - uses: r-lib/actions/check-r-package@v2
+        with:
+          upload-snapshots: true
