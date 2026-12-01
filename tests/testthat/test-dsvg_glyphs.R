@@ -96,8 +96,18 @@ emoji_font <- local({
   fonts <- systemfonts::system_fonts()
   fonts[grepl("Color Emoji", fonts$family), c("family", "path", "index")][1, ]
 })
+# A colour emoji font can hold vector glyphs (COLRv1, as on Fedora) that
+# FreeType cannot draw as an image: the emoji is then left out of the svg.
+emoji_font_has_bitmaps <- function() {
+  emo <- systemfonts::glyph_info("\U1F600", path = emoji_font$path,
+                                 index = emoji_font$index, size = 24)
+  raster <- systemfonts::glyph_raster(emo$index, path = emoji_font$path,
+                                      index = emoji_font$index, size = 24)[[1]]
+  !is.null(raster) && length(raster) > 0
+}
 skip_if_no_emoji_font <- function() {
   skip_if(is.na(emoji_font$path), "no colour emoji font")
+  skip_if_not(emoji_font_has_bitmaps(), "colour emoji font without bitmaps")
 }
 # "Hi" in the sans font followed by an emoji in the colour emoji font
 mixed_glyphs <- function(emoji = "\U1F600", size = 24) {
