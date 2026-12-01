@@ -33,13 +33,13 @@ Source:
 [`DESCRIPTION`](https://github.com/davidgohel/ggiraph/blob/main/DESCRIPTION)
 
 Gohel D, Skintzos P (2026). *ggiraph: Make 'ggplot2' Graphics
-Interactive*. R package version 0.9.8.054,
+Interactive*. R package version 0.9.9.001,
 <https://davidgohel.github.io/ggiraph/>.
 
     @Manual{,
       title = {ggiraph: Make 'ggplot2' Graphics Interactive},
       author = {David Gohel and Panagiotis Skintzos},
       year = {2026},
-      note = {R package version 0.9.8.054},
+      note = {R package version 0.9.9.001},
       url = {https://davidgohel.github.io/ggiraph/},
     }
