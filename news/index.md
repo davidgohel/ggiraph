@@ -1,6 +1,17 @@
 # Changelog
 
+## ggiraph 0.9.9
+
+### Issues
+
+- The tests of colour emojis are skipped when the emoji font has no
+  bitmaps, as on Fedora where Noto Color Emoji is a COLRv1 font:
+  FreeType does not draw these glyphs as images, and the emoji is left
+  out of the svg.
+
 ## ggiraph 0.9.8
+
+CRAN release: 2026-11-30
 
 ### Features
 
